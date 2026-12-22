@@ -1,0 +1,644 @@
+
+/* BASIC RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #10120f;
+    color: #f5f5ef;
+    font-family: 'DM Sans', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+:root {
+    --green: #c6f36a;
+    --dark: #10120f;
+    --grey: #969a90;
+    --card: #191c18;
+}
+
+
+/* NAVIGATION */
+
+.navbar {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #10120f;
+    border-bottom: 1px solid #292c27;
+}
+
+.logo {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--green);
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    font-size: 13px;
+    color: #c1c4bb;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--green);
+}
+
+.nav-button {
+    border: 1px solid #4b5046;
+    padding: 12px 19px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.nav-button:hover {
+    background: var(--green);
+    color: var(--dark);
+    border-color: var(--green);
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 650px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+
+    background:
+    linear-gradient(90deg, #10120f 5%, rgba(16,18,15,0.94) 35%, rgba(16,18,15,0.2) 100%),
+    url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1800&q=85');
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.section-tag {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--green);
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(65px, 9vw, 115px);
+    line-height: 0.88;
+    margin: 28px 0;
+    letter-spacing: -2px;
+}
+
+.hero h1 span {
+    color: var(--green);
+}
+
+.hero-content p {
+    max-width: 440px;
+    color: #b4b7ae;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.primary-btn {
+    display: inline-block;
+    padding: 16px 25px;
+    background: var(--green);
+    color: #11140e;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+.hero-bottom {
+    display: flex;
+    gap: 45px;
+    margin-top: 85px;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #92968c;
+}
+
+
+/* GENERAL SECTION */
+
+.section-padding {
+    padding: 100px 8%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 55px;
+    margin-top: 10px;
+}
+
+.section-heading h2 span {
+    color: var(--green);
+}
+
+.text-link {
+    font-size: 12px;
+    color: var(--green);
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--green);
+}
+
+
+/* NEWS SECTION */
+
+.news-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 22px;
+}
+
+.news-card {
+    background: var(--card);
+    border: 1px solid #292c27;
+    transition: 0.35s;
+}
+
+.news-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--green);
+}
+
+.news-image {
+    height: 235px;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+
+.image-one {
+    background-image: url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=900&q=85');
+}
+
+.image-two {
+    background-image: url('https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=900&q=85');
+}
+
+.image-three {
+    background-image: url('https://images.unsplash.com/photo-1518604666860-9ed391f76460?auto=format&fit=crop&w=900&q=85');
+}
+
+.category {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    background: var(--green);
+    color: #10120f;
+    padding: 7px 10px;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.news-info {
+    padding: 25px;
+}
+
+.date {
+    color: var(--green);
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.news-info h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 27px;
+    line-height: 1.15;
+    margin: 15px 0;
+}
+
+.news-info p {
+    color: var(--grey);
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.read-more {
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--green);
+    letter-spacing: 1px;
+}
+
+
+/* FIXTURES SECTION */
+
+.fixtures-section {
+    background: #171a15;
+}
+
+.live-label {
+    color: var(--green);
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.fixture-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.fixture-card {
+    background: #20241d;
+    padding: 30px;
+    border: 1px solid #30352b;
+}
+
+.league-name {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--green);
+}
+
+.match {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 40px 0;
+}
+
+.team {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.team-icon {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #f4f4ed;
+    color: #111;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.arsenal {
+    background: #db3039;
+    color: white;
+}
+
+.city {
+    background: #77c8ec;
+    color: #111;
+}
+
+.barca {
+    background: #a92648;
+    color: white;
+}
+
+.madrid {
+    background: #f4f4ed;
+    color: #1749a0;
+}
+
+.match-time {
+    text-align: center;
+}
+
+.match-time strong {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 32px;
+}
+
+.match-time small {
+    display: block;
+    color: var(--grey);
+    font-size: 9px;
+    margin-top: 8px;
+}
+
+.fixture-footer {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #393e34;
+    padding-top: 18px;
+    font-size: 9px;
+    color: #a7aa9e;
+    letter-spacing: 1px;
+}
+
+.fixture-footer span:last-child {
+    color: var(--green);
+}
+
+.fixture-note {
+    color: var(--grey);
+    font-size: 10px;
+    margin-top: 20px;
+}
+
+
+/* CLUB SECTION */
+
+.clubs-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.club-card {
+    min-height: 190px;
+    background: var(--card);
+    border: 1px solid #2d3129;
+    padding: 28px;
+    position: relative;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    overflow: hidden;
+}
+
+.club-card:hover {
+    background: var(--green);
+    color: #10120f;
+    transform: translateY(-5px);
+}
+
+.club-number {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    color: #777d70;
+    font-size: 12px;
+}
+
+.club-card h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 42px;
+}
+
+.club-card span:last-child {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin-top: 8px;
+}
+
+
+/* QUOTE SECTION */
+
+.quote-section {
+    text-align: center;
+    padding: 110px 8%;
+    background: #c6f36a;
+    color: #10120f;
+}
+
+.quote-section .section-tag {
+    color: #454e34;
+}
+
+.quote-section h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(35px, 6vw, 75px);
+    line-height: 1.05;
+    margin: 35px 0;
+}
+
+.quote-section h2 span {
+    color: #667e3d;
+}
+
+.quote-section p {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+
+/* FOOTER */
+
+.footer {
+    padding: 60px 8% 25px;
+    background: #0b0d0a;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 50px;
+}
+
+.footer-top p {
+    font-size: 12px;
+    color: var(--grey);
+    margin-top: 10px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-links a {
+    font-size: 12px;
+    color: #b7b9b1;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--green);
+}
+
+.footer-bottom {
+    border-top: 1px solid #292c27;
+    padding-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    color: #777c72;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .section-padding {
+        padding: 75px 5%;
+    }
+
+    .news-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .featured-card {
+        grid-column: span 2;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .navbar {
+        height: auto;
+        padding: 20px 5%;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .logo {
+        font-size: 28px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        gap: 17px;
+        flex-wrap: wrap;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 600px;
+        padding: 60px 6%;
+        background-position: 60% center;
+    }
+
+    .hero h1 {
+        font-size: 70px;
+    }
+
+    .hero-content p {
+        font-size: 13px;
+    }
+
+    .hero-bottom {
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 65px;
+    }
+
+    .section-heading {
+        align-items: start;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .section-heading h2 {
+        font-size: 45px;
+    }
+
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-card {
+        grid-column: span 1;
+    }
+
+    .news-image {
+        height: 220px;
+    }
+
+    .fixture-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .fixture-card {
+        padding: 20px;
+    }
+
+    .clubs-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .club-card {
+        min-height: 160px;
+    }
+
+    .quote-section {
+        padding: 80px 6%;
+    }
+
+    .footer-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+        line-height: 1.6;
+    }
+
+}
